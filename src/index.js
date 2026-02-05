@@ -8,6 +8,7 @@ import Home from "./Pages/Home";
 import AboutUs from "./Pages/AboutUs";
 import Product from "./Pages/Product";
 import Login from "./Pages/Login";
+import PageNotFound from "./Pages/PageNotFound";
 
 let routes = createBrowserRouter([
   {
@@ -23,12 +24,16 @@ let routes = createBrowserRouter([
         element: <AboutUs></AboutUs>,
       },
       {
-        path: "/product",
+        path: "/product/:productId",
         element: <Product></Product>,
       },
       {
         path: "/login",
         element: <Login></Login>,
+      },
+      {
+        path: "*",
+        element: <PageNotFound></PageNotFound>,
       },
     ],
   },

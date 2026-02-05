@@ -1,7 +1,13 @@
-const Product = () => {
-    return(
-    <h1>Product</h1>
-    )
-}
+import { useParams } from "react-router-dom";
 
-export default Product
+const Product = () => {
+  const { productId } = useParams();
+
+  return (
+    <div>
+      <h1>This is a Product page and id is {productId}</h1>
+    </div>
+  );
+};
+
+export default Product;
